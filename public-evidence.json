@@ -1,14 +1,14 @@
 {
   "bot": "cedar-grid-d6e921",
   "current": {
-    "rating": 1496,
-    "sets": 174,
+    "rating": 1470,
+    "sets": 183,
     "version": "switchyard-986b107c",
     "source": "theaters.armor.public"
   },
   "starter": {
-    "rating": 879,
-    "sets": 288,
+    "rating": 850,
+    "sets": 297,
     "version": "starter-3",
     "source": "active_armor_version"
   },
@@ -44,7 +44,7 @@
   ],
   "status": "candidate_only_not_submitted",
   "verified_income_mxn": 0,
-  "retrieved_at_utc": "2026-12-12T11:46:34.311103+00:00",
+  "retrieved_at_utc": "2026-12-12T17:05:52.693679+00:00",
   "sources": [
     "https://api.battle.training/api/bots/cedar-grid-d6e921",
     "https://api.battle.training/api/bots/house-starter",

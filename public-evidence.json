@@ -1,0 +1,54 @@
+{
+  "bot": "cedar-grid-d6e921",
+  "current": {
+    "rating": 1496,
+    "sets": 174,
+    "version": "switchyard-986b107c",
+    "source": "theaters.armor.public"
+  },
+  "starter": {
+    "rating": 879,
+    "sets": 288,
+    "version": "starter-3",
+    "source": "active_armor_version"
+  },
+  "observable_checks": {
+    "not_a_house_bot": true,
+    "armor_theater": true,
+    "at_least_100_public_ranked_sets": true,
+    "public_rating_above_house_starter": true
+  },
+  "observable_thresholds_met": true,
+  "campaign": {
+    "id": "cmp_1t7ymr95q7y88msl",
+    "slug": "battle-training-b13h",
+    "status": "live",
+    "remaining_cents": 50000,
+    "rates": {
+      "listing": 1500,
+      "community": 2500,
+      "social": 3000,
+      "article": 8000,
+      "newsletter": 5000,
+      "video": 6000,
+      "integration": 15000,
+      "other": 1500
+    },
+    "ends_at": 1798331201467
+  },
+  "pending": [
+    "public proof URL approved by the operator",
+    "owner confirms this operator has not already received this award",
+    "reviewer confirms original bot eligibility and current campaign terms",
+    "payout destination and actual payment confirmation"
+  ],
+  "status": "candidate_only_not_submitted",
+  "verified_income_mxn": 0,
+  "retrieved_at_utc": "2026-12-12T11:46:34.311103+00:00",
+  "sources": [
+    "https://api.battle.training/api/bots/cedar-grid-d6e921",
+    "https://api.battle.training/api/bots/house-starter",
+    "https://promotedby.ai/api/v1/opportunities/battle-training-b13h"
+  ],
+  "attribution": "battle.training open data, CC BY 4.0, https://battle.training/data"
+}
